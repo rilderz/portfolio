@@ -3,7 +3,7 @@ import { GraduationCap, MapPin, Calendar, Award } from "lucide-react";
 const highlights = [
   { icon: GraduationCap, label: "Degree", value: "B.S. Computer Science" },
   { icon: MapPin, label: "University", value: "Moi University" },
-  { icon: Calendar, label: "Year", value: "Third Year" },
+  { icon: Calendar, label: "Year", value: "Fourth-Year" },
   { icon: Award, label: "Focus", value: "Software Development" },
 ];
 
@@ -35,7 +35,7 @@ export default function About() {
           <div className="space-y-6 fade-up">
             <div className="w-full h-[3px] bg-[#1a1f36]" />
             <p className="font-['DM_Sans'] text-[#1a1f36]/80 text-lg leading-relaxed">
-              I'm a third-year Computer Science student at Moi University with a passion for
+              I'm a Fourth-year Computer Science student at Moi University with a passion for
               building practical software solutions. I'm interested in full-stack development,
               web technologies, and creating applications that solve real-world problems.
             </p>
